@@ -21,7 +21,6 @@
 <h2> 👨🏻‍💻 &nbsp;A Little Bit About Me and My Interests</h2>
 
 ```yaml
-```yaml
 name: parsaBahrami
 
 current_roles:
@@ -92,10 +91,6 @@ hobbies:
   ]
 ```
 
-
-
-```
-  
 ---  
   
 <h2> 🚀 &nbsp;Some Tools I Have Used and Learned</h2>
