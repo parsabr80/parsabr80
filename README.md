@@ -21,33 +21,78 @@
 <h2> 👨🏻‍💻 &nbsp;A Little Bit About Me and My Interests</h2>
 
 ```yaml
+```yaml
 name: parsaBahrami
-located_in: Iran, Qazvin
-current_job: FrontEnd Developer
+
+current_roles:
+  [
+    "Frontend Developer",
+    "Junior DevOps Engineer"
+  ]
+
 education:
   [
     "Associate's Degree in Software Engineering",
-    "Currently pursuing Bachelor's in Software Engineering (BSc) at Islamic Azad University of Qazvin",
-    "Self-Taught Frontend Developer with Practical Experience",
+    "Currently pursuing Bachelor's Degree in Software Engineering (BSc)",
+    "Self-Taught Developer with Real-World Deployment & Infrastructure Experience"
   ]
 
 fields_of_interests:
   [
- "Frontend Development",
-    "Hardware Programming",
-    "IoT & Embedded Systems",
-    "Networking & Cabling",
-    "VPN & Network Security",
-
+    "Frontend Development",
+    "DevOps & Infrastructure",
+    "Cloud & VPS Infrastructure",
+    "Linux Server Administration",
+    "Containerization Technologies",
+    "Virtualization & ESXi",
+    "Networking & Server Security",
+    "IoT & Embedded Systems"
   ]
+
 technical_background:
   [
-    "Frontend Developer (HTML, CSS, JavaScript, React, Tailwind, Next.js)",
-    "Intern - Frontend Development using HTML, CSS, JavaScript, and React",
+    "Frontend Development with HTML, CSS, JavaScript, React, TailwindCSS, and Next.js",
+    "Dockerizing and Deploying React/Next.js Applications on VPS",
+    "Configuring Nginx Reverse Proxy",
+    "Working with Linux Servers and Virtual Machines",
+    "Managing Virtualization using VMware ESXi",
+    "Experience with VPS Infrastructure and Self-Hosted Services"
   ]
 
-currently_learning: ["React Native, Android & iOS App Development"]
-hobbies: ["Gaming", "Coding", "Sport", "Comedy"]
+currently_learning:
+  [
+    "CI/CD Pipelines",
+    "GitHub Actions",
+    "Infrastructure Optimization & Deployment",
+    "Advanced Linux Administration",
+    "Monitoring & Production Environments",
+    "Scalable Deployment Architectures"
+  ]
+
+tools_and_technologies:
+  [
+    "React",
+    "Next.js",
+    "TailwindCSS",
+    "Docker",
+    "Nginx",
+    "Linux",
+    "VMware ESXi",
+    "Git & GitHub",
+    "VPS & Linux Server Management"
+  ]
+
+hobbies:
+  [
+    "Coding",
+    "Gaming",
+    "Gym & Fitness",
+    "Tech Exploration",
+    "Comedy"
+  ]
+```
+
+
 
 ```
   
