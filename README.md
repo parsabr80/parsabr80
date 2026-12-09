@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:06B6D4&height=200&section=header&text=Parsa%20Bahrami&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=Frontend%20Engineer%20%7C%20DevOps%20Enthusiast&descAlignY=58&descSize=17" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:06B6D4&height=200&section=header&text=Parsa%20Bahrami&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=Frontend%20Engineer&descAlignY=58&descSize=17" width="100%" />
 
 # Hi, I'm Parsa Bahrami 👋
 
