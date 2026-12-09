@@ -142,6 +142,22 @@ The main React web client of the MetaRang metaverse platform. I worked on authen
 
 ---
 
+## 📊 GitHub Activity
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%3Aparsabr80%2Btype%3Apr%2Bis%3Amerged&query=%24.total_count&label=Merged%20PRs&color=2563EB&style=for-the-badge&logo=github" />
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%3Aparsabr80%2Btype%3Apr&query=%24.total_count&label=Total%20PRs&color=06B6D4&style=for-the-badge&logo=github" />
+
+<br/><br/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=parsabr80&show_icons=true&include_all_commits=true&show=reviews,prs_merged,prs_merged_percentage&hide_border=true&bg_color=0F172A&title_color=06B6D4&text_color=E2E8F0&icon_color=2563EB" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=parsabr80&layout=compact&langs_count=6&hide_border=true&bg_color=0F172A&title_color=06B6D4&text_color=E2E8F0" />
+
+</div>
+
+---
+
 ## 📚 Currently Exploring
 
 I'm continuously improving my engineering skills, with a particular interest in:
