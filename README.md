@@ -27,57 +27,13 @@ I enjoy transforming complex codebases into modular, maintainable systems, build
 ## 👨‍💻 About Me
 
 ```yaml
-name: Parsa Bahrami
+I'm a Mid-Level Frontend Developer focused on building scalable and maintainable web applications with React and Next.js.
 
-professional_roles:
-  - Mid-Level Frontend Developer
-  - Junior DevOps Engineer
+My experience includes large-scale frontend refactoring, modernizing existing codebases, designing reusable component architectures, improving application performance, and maintaining code quality in production environments.
 
-education:
-  - Associate's Degree in Software Engineering
-  - Currently pursuing a Bachelor's Degree in Software Engineering
+Alongside frontend engineering, I have hands-on experience with Docker, Linux, Nginx, VPS deployment, and VMware ESXi. I'm currently expanding my expertise in DevOps, infrastructure automation, and CI/CD practices.
 
-professional_focus:
-  - Frontend Engineering
-  - React & Next.js Development
-  - Software Architecture
-  - Large-Scale Codebase Refactoring
-  - Modular & Reusable Component Architecture
-  - Frontend Performance Optimization
-  - Application Stability & Code Quality
-
-frontend_experience:
-  - Developing and redesigning production web applications
-  - Modernizing legacy frontend codebases
-  - Building reusable and maintainable UI components
-  - Improving component architecture and application structure
-  - REST API integration and state management
-  - Debugging complex functional and visual issues
-  - Dependency management and frontend security improvements
-
-infrastructure_experience:
-  - Docker-based application deployment
-  - Nginx configuration and reverse proxy
-  - Linux server environments
-  - VPS infrastructure
-  - VMware ESXi virtualization
-  - Self-hosted services
-
-currently_learning:
-  - CI/CD Automation
-  - GitHub Actions
-  - Advanced Linux Administration
-  - Infrastructure Monitoring
-  - Server Security & Hardening
-  - Deployment Automation
-  - Scalable Infrastructure Architecture
-
-areas_of_interest:
-  - Cloud & Infrastructure Engineering
-  - DevOps & Automation
-  - Networking & Server Administration
-  - Map-Based Applications
-  - IoT & Embedded Systems
+Education: Associate's Degree in Software Engineering | Currently pursuing a Bachelor's Degree in Software Engineering.
 ```
 
 ---
