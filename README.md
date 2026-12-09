@@ -1,4 +1,4 @@
- <div align="center">
+<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:06B6D4&height=200&section=header&text=Parsa%20Bahrami&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=Frontend%20Engineer&descAlignY=58&descSize=17" width="100%" />
 
@@ -110,6 +110,35 @@ Modernization of a map-based web application using MapLibre and Three.js, with a
 - Working with modern mapping and 3D technologies.
 
 🔗 [View Map Frontend Pull Request](https://github.com/iranpsc/Metaverse-Rang-MAP-front/pull/7)
+
+### MetaRang Web App — React Frontend
+
+The main React web client of the MetaRang metaverse platform. I worked on authentication, map and 3D features, reusable components, and UI.
+
+🔗 [View Repository](https://github.com/WORLD-OF-METARANG/app-reactjs)
+
+**🔐 Security & Authentication**
+- **Refactored the auth flow** with `AuthMiddleware`, `PrivateComponent`, `PublicComponent` and a `useAuth` hook.
+- **Removed the token from the URL** to close a security gap.
+
+**🗺️ Map & 3D**
+- **Built the building placement flow** using `react-map-gl` and `react-three-map` with FBX models, plus a rotation control.
+- **Built the construction countdown card** with a cancel-build action.
+- **Set up the MapLibre GL 6 worker** for the Vite 7 / React 19 stack.
+
+**🧩 Reusable Architecture**
+- **Merged three sidebars into one generic, items-driven `Sidebar`.**
+- **Turned `VodList` into a generic list** that picks its columns and row component by type.
+- **Refactored the KYC identity components** (`IdentityTab`, `IdentityInputs`, `IdentityInfo`).
+- **Moved data fetching up to the parent** (`DynastyTab`) to simplify child components.
+
+**✨ Features & UI**
+- **Added infinite-scroll ISIC activity search** to the building info form.
+- **Enforced a strict character limit** in the rich text editor, including over-limit paste.
+- **Added real-time online status** on the Following page with Socket.IO.
+- **Rebuilt the fullscreen photo gallery** and **ported the citizen card UI** to styled-components.
+
+**Tech:** React · Vite · styled-components · MapLibre GL · Three.js · Socket.IO
 
 ---
 
