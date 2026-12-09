@@ -21,72 +21,92 @@
 <h2> 👨🏻‍💻 &nbsp;A Little Bit About Me and My Interests</h2>
 
 ```yaml
-name: parsaBahrami
+name: Parsa Bahrami
 
 current_roles:
   [
-    "Frontend Developer",
-    "Junior DevOps Engineer"
+    "Mid-Level Frontend Developer",
+    "Junior DevOps & Infrastructure Engineer"
   ]
 
 education:
   [
     "Associate's Degree in Software Engineering",
-    "Currently pursuing Bachelor's Degree in Software Engineering (BSc)",
-    "Self-Taught Developer with Real-World Deployment & Infrastructure Experience"
+    "Currently Pursuing Bachelor's Degree in Software Engineering (BSc)",
+    "Self-Taught Software Engineer with Hands-On Experience in Production-Oriented Development and Deployment"
   ]
 
 fields_of_interests:
   [
-    "Frontend Development",
-    "DevOps & Infrastructure",
+    "Frontend Engineering & Software Architecture",
+    "React & Next.js Application Development",
+    "Frontend Architecture & Large-Scale Refactoring",
+    "Reusable Component Systems & Modular UI Architecture",
+    "Software Performance Optimization",
+    "DevOps & Infrastructure Engineering",
     "Cloud & VPS Infrastructure",
     "Linux Server Administration",
-    "Containerization Technologies",
-    "Virtualization & ESXi",
+    "Containerization & Virtualization",
     "Networking & Server Security",
     "IoT & Embedded Systems"
   ]
 
 technical_background:
   [
-    "Frontend Development with HTML, CSS, JavaScript, React, TailwindCSS, and Next.js",
-    "Dockerizing and Deploying React/Next.js Applications on VPS",
-    "Configuring Nginx Reverse Proxy",
+    "Developing and Redesigning Production Web Applications Using React, Next.js, and Tailwind CSS",
+    "Large-Scale Frontend Refactoring and Codebase Modernization",
+    "Designing Modular, Reusable, and Maintainable Component Architectures",
+    "Improving Frontend Code Quality, Application Stability, and Maintainability",
+    "REST API Integration and Application State Management",
+    "Frontend Performance Optimization and Rendering Improvements",
+    "Debugging Complex Functional and Visual Issues",
+    "Dependency Management, Security Improvements, and Code Quality Practices",
+    "Developing and Modernizing Map-Based Web Applications Using MapLibre and Three.js",
+    "Dockerizing and Deploying React/Next.js Applications on VPS Infrastructure",
+    "Configuring Nginx Reverse Proxy and Web Server Environments",
     "Working with Linux Servers and Virtual Machines",
-    "Managing Virtualization using VMware ESXi",
-    "Experience with VPS Infrastructure and Self-Hosted Services"
+    "Managing Virtualization Environments Using VMware ESXi",
+    "Deploying and Managing Self-Hosted Services"
   ]
 
 currently_learning:
   [
-    "CI/CD Pipelines",
-    "GitHub Actions",
-    "Infrastructure Optimization & Deployment",
-    "Advanced Linux Administration",
-    "Monitoring & Production Environments",
-    "Scalable Deployment Architectures"
+    "CI/CD Pipeline Design and Implementation",
+    "Advanced GitHub Actions Workflows",
+    "Linux System Administration",
+    "Production Infrastructure Monitoring",
+    "Server Hardening and Security",
+    "Infrastructure Optimization and Automation",
+    "Scalable Deployment Architectures",
+    "Cloud Infrastructure and DevOps Best Practices"
   ]
 
 tools_and_technologies:
   [
+    "JavaScript",
     "React",
     "Next.js",
-    "TailwindCSS",
+    "Tailwind CSS",
+    "HTML5 & CSS3",
+    "REST APIs",
+    "Git & GitHub",
     "Docker",
     "Nginx",
     "Linux",
     "VMware ESXi",
-    "Git & GitHub",
-    "VPS & Linux Server Management"
+    "VPS & Linux Server Management",
+    "MapLibre GL",
+    "Three.js",
+    "GitHub Actions"
   ]
 
 hobbies:
   [
-    "Coding",
+    "Software Development",
     "Gaming",
     "Gym & Fitness",
-    "Tech Exploration",
+    "Technology Exploration",
+    "Infrastructure Experimentation",
     "Comedy"
   ]
 ```
